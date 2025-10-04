@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+
+body {
+  width: 100vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+header {
+  margin: 0 auto;
+  max-width: 550px;
+  border-bottom: 1px solid #f3f3f3;
+  padding: 20px;
+}
+
+.logo img {
+  display: block;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.button {
+  width: 100%;
+  max-width: 100px;
+  display: inline-block;
+  padding: 16px 30px;
+  margin: 15px 15px 15px 0px;
+  background-color: #489dff;
+  color: #ffffff;
+  text-decoration: none;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #1a75dc;
+}
+
+.images span {
+  color: #489dff;
+  font-weight: bold;
+}
+
+.images h2 {
+  margin-bottom: 0px;
+}
+
+a {
+  font-weight: 700;
+}
+
+.rubicon img {
+  margin-bottom: -50px;
+}
+
+.camera img {
+  margin-bottom: -50px;
+}
+
+.generator img {
+  margin-top: 50px;
+  margin-bottom: -50px;
+}
+
+.creator img {
+  margin-top: 50px;
+  margin-bottom: -50px;
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  margin: 0 auto;
+  max-width: 550px;
+  border-top: 1px solid #f3f3f3;
+  padding: 10px;
+}
+
+footer img {
+  margin-right: 5px;
+  transition: 0.3s ease;
+}
+
+footer img:hover {
+  transform: scale(1.2);
+}
+
+footer a {
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+footer a:hover {
+  color: #116dd7;
+}
